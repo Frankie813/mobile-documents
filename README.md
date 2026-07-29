@@ -1,5 +1,8 @@
 # studylink/mobile-documents
 
+[![Latest version](https://img.shields.io/packagist/v/studylink/mobile-documents.svg)](https://packagist.org/packages/studylink/mobile-documents)
+[![License](https://img.shields.io/packagist/l/studylink/mobile-documents.svg)](LICENSE)
+
 Native document viewer and picker for NativePHP Mobile. Opens a local file in the OS
 preview, and raises the OS document picker so the user can choose one.
 
@@ -8,16 +11,9 @@ anyone building on NativePHP Mobile. Requires `nativephp/mobile` v3 or v4.
 
 ## Installation
 
-This package is not on Packagist yet, so point Composer at the repository first:
-
 ```bash
-composer config repositories.mobile-documents vcs https://github.com/Frankie813/mobile-documents
-composer require studylink/mobile-documents:^1.0
+composer require studylink/mobile-documents
 ```
-
-The package name (`studylink/mobile-documents`) and the repository it is hosted in
-(`Frankie813/mobile-documents`) differ — the first is what you require, the second is
-only where Composer fetches it from.
 
 Then allowlist the provider in your app's `NativeServiceProvider::plugins()`:
 
