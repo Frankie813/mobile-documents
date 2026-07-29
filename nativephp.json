@@ -1,0 +1,36 @@
+{
+    "namespace": "Documents",
+    "bridge_functions": [
+        {
+            "name": "Documents.Open",
+            "android": "com.studylink.documents.DocumentsFunctions.Open",
+            "android_params": ["context"],
+            "ios": "DocumentsFunctions.Open",
+            "description": "Open a local file in the OS document preview"
+        },
+        {
+            "name": "Documents.Pick",
+            "android": "com.studylink.documents.DocumentsFunctions.Pick",
+            "ios": "DocumentsFunctions.Pick",
+            "description": "Let the user pick a document; the result arrives as a DocumentPicked event"
+        }
+    ],
+    "android": {
+        "min_version": 26,
+        "permissions": [],
+        "dependencies": {
+            "implementation": []
+        }
+    },
+    "ios": {
+        "min_version": "16.0",
+        "info_plist": {},
+        "dependencies": {
+            "swift_packages": [],
+            "pods": []
+        }
+    },
+    "events": [
+        "StudyLink\\Documents\\Events\\DocumentPicked"
+    ]
+}
