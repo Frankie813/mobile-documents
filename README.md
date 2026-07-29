@@ -8,9 +8,16 @@ anyone building on NativePHP Mobile. Requires `nativephp/mobile` v3 or v4.
 
 ## Installation
 
+This package is not on Packagist yet, so point Composer at the repository first:
+
 ```bash
-composer require studylink/mobile-documents
+composer config repositories.mobile-documents vcs https://github.com/Frankie813/mobile-documents
+composer require studylink/mobile-documents:^1.0
 ```
+
+The package name (`studylink/mobile-documents`) and the repository it is hosted in
+(`Frankie813/mobile-documents`) differ — the first is what you require, the second is
+only where Composer fetches it from.
 
 Then allowlist the provider in your app's `NativeServiceProvider::plugins()`:
 
